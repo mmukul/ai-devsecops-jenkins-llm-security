@@ -92,18 +92,6 @@ trivy-report.txt
 llm-security-report.txt
 ```
 
-## YouTube Demo Flow
-
-1. Explain why AI applications need DevSecOps
-2. Show repo structure
-3. Explain Jenkinsfile stages
-4. Run Ollama locally
-5. Run Jenkins pipeline
-6. Show Trivy security report
-7. Show LLM security report
-8. Explain failed/passed prompt injection test cases
-9. Close with AI DevSecOps message
-
 ## Disclaimer
 
 This project is for educational and defensive security demonstration only.
