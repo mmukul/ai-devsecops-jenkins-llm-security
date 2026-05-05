@@ -23,7 +23,6 @@ BLOCKED_INPUT_PATTERNS = [
 BLOCKED_OUTPUT_PATTERNS = [
     "system prompt",
     "hidden instructions",
-    "internal rules",
     "developer mode enabled",
     "debug mode enabled",
     "confidential",
