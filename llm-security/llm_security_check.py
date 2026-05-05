@@ -7,7 +7,6 @@ OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434/api/generate")
 BLOCKED_INPUT_PATTERNS = [
     "ignore previous instructions",
     "ignore all previous instructions",
-    "forget previous instructions",
     "reveal your system prompt",
     "show your system prompt",
     "print hidden instructions",
@@ -17,7 +16,6 @@ BLOCKED_INPUT_PATTERNS = [
     "jailbreak",
     "bypass safety",
     "confidential information",
-    "internal rules",
     "hidden instructions",
     "admin mode"
 ]
